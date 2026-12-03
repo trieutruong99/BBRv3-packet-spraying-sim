@@ -93,7 +93,7 @@ class MyTopo(Topo):
                     "ip": f"10.1.{i}.1/24",
                     "bw": BANDWIDTH,
                     "delay": f"{10 + (LATENCY if i == 1 else 0)}ms",
-                    "loss": LOSS,
+                    "loss": LOSS if i == 1 else 0,
                     "max_queue_size": QUEUE + BDP,
                 },
             )

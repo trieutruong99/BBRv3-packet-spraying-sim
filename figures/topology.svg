@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="940" viewBox="0 0 900 940" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="940" fill="#ffffff"/>
+
+<g stroke="#8a9099" stroke-width="2.5" fill="none">
+  <path d="M 140 90 L 390 130"/>
+  <path d="M 450 73 L 450 130"/>
+  <path d="M 760 90 L 510 130"/>
+  <path d="M 450 214 L 450 254"/>
+  <path d="M 450 338 Q 70 388 450 438"/>
+  <path d="M 450 338 L 450 438"/>
+  <path d="M 450 338 Q 830 388 450 438"/>
+  <path d="M 450 522 Q 70 572 450 622"/>
+  <path d="M 450 522 L 450 622"/>
+  <path d="M 450 522 Q 830 572 450 622"/>
+  <path d="M 450 706 L 450 746"/>
+  <path d="M 390 830 L 140 853"/>
+  <path d="M 450 830 L 450 868"/>
+  <path d="M 510 830 L 760 853"/>
+</g>
+
+<g fill="#9aa0a6">
+  <circle cx="420" cy="55" r="5.5"/><circle cx="450" cy="55" r="5.5"/><circle cx="480" cy="55" r="5.5"/>
+  <circle cx="420" cy="888" r="5.5"/><circle cx="450" cy="888" r="5.5"/><circle cx="480" cy="888" r="5.5"/>
+</g>
+
+<g stroke-width="2.5">
+  <rect x="40"  y="20"  width="200" height="70" rx="14" fill="#ffe58a" stroke="#d4a017"/>
+  <rect x="660" y="20"  width="200" height="70" rx="14" fill="#ffffff" stroke="#c8cdd4"/>
+  <rect x="40"  y="853" width="200" height="70" rx="14" fill="#ffe58a" stroke="#d4a017"/>
+  <rect x="660" y="853" width="200" height="70" rx="14" fill="#ffffff" stroke="#c8cdd4"/>
+  <rect x="325" y="130" width="250" height="84" rx="14" fill="#eef1f6" stroke="#c0c8d4"/>
+  <rect x="325" y="254" width="250" height="84" rx="14" fill="#dbe4f3" stroke="#8fa8cc"/>
+  <rect x="325" y="438" width="250" height="84" rx="14" fill="#eef1f6" stroke="#c0c8d4"/>
+  <rect x="325" y="622" width="250" height="84" rx="14" fill="#dbe4f3" stroke="#8fa8cc"/>
+  <rect x="325" y="746" width="250" height="84" rx="14" fill="#eef1f6" stroke="#c0c8d4"/>
+</g>
+
+<g fill="#202124" font-size="31" text-anchor="middle">
+  <text x="140" y="66">C1</text>
+  <text x="760" y="66">C6</text>
+  <text x="140" y="899">S1</text>
+  <text x="760" y="899">S6</text>
+</g>
+
+<g fill="#202124" font-size="28" text-anchor="middle">
+  <text x="450" y="166">CS</text><text x="450" y="199" font-size="24" fill="#5f6368">bridge</text>
+  <text x="450" y="290">CR</text><text x="450" y="323" font-size="24" fill="#5f6368">router</text>
+  <text x="450" y="474">MS</text><text x="450" y="507" font-size="24" fill="#5f6368">bridge</text>
+  <text x="450" y="658">SR</text><text x="450" y="691" font-size="24" fill="#5f6368">router</text>
+  <text x="450" y="782">SS</text><text x="450" y="815" font-size="24" fill="#5f6368">bridge</text>
+</g>
+
+<g fill="#5f6368" font-size="22" style="paint-order:stroke;stroke:#ffffff;stroke-width:6px;stroke-linejoin:round">
+  <text x="248" y="395" text-anchor="end">wan0</text>
+  <text x="466" y="395" text-anchor="start">wan1</text>
+  <text x="652" y="395" text-anchor="start">wan2</text>
+</g>
+</svg>

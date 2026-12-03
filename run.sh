@@ -16,7 +16,7 @@ for link in "${LINK_SWEEP[@]}"; do
   sudo mn -c >/dev/null 2>&1
   sudo $BENCHMARK_SCRIPT --link-count $link "$@" >>$output 2>>$err || exit 1
 done
-echo "===== Start loss sweep =====" >>$output
+echo "===== Start loss skew sweep =====" >>$output
 for loss in "${LOSS_SWEEP[@]}"; do
   sudo mn -c >/dev/null 2>&1
   sudo $BENCHMARK_SCRIPT --loss $loss "$@" >>$output 2>>$err || exit 1
